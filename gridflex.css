@@ -1,0 +1,55 @@
+body {
+    margin:0;
+    font-family: 'Times New Roman', Times, serif;
+    color:rgb(12, 1, 1);
+    background: rgb(153, 178, 185);
+    min-height: 100vh;
+    display:grid;
+    grid-template-rows: auto auto 1fr auto;
+}
+header {
+    background: rgb(0, 0, 0);
+    color:rgb(235, 243, 243);
+    text-align: left;
+    font-size:50px;
+    font-weight: bold;
+}
+footer {
+    background: rgb(0, 0, 0);
+    color:rgb(235, 243, 243);
+    text-align: left;
+}
+nav {
+    background: rgb(72, 100, 69);
+    text-align: left;
+    padding: 16px;
+}
+
+.flex-container{
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px;
+    padding: 10px;
+    border-radius: 8px;
+}
+.flex-item {
+    flex:1;
+    background: rgb(52, 80, 48);
+    color: whitesmoke;
+    text-align: left;
+    padding:4px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 20px;
+}
+main {
+    display: flex;
+    gap:16px;
+    padding:16px;
+}
+article {
+    flex:3;
+    background: rgb(206, 219, 219);
+    padding: 16px;
+    border-radius: 8px;
+}

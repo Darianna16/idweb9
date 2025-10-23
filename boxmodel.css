@@ -1,0 +1,18 @@
+.container{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgb(164, 90, 233);
+    justify-content: space-around;
+}
+.caja{
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    color: rgb(44, 15, 211);
+    background-color: rgb(119, 211, 211);
+    text-align: center;
+    border: 3px solid rgb(22, 155, 148);
+    margin: 50px;
+    border-radius: 8px;
+}
