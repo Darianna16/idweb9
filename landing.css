@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(12, 1, 1);
+    background: rgb(153, 178, 185);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto auto auto 1fr auto;
+}
+header {
+    background: rgb(0, 0, 0);
+    color: rgb(235, 243, 243);
+    text-align: left;
+    font-size: 50px;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 8px 8px;
+}
+nav {
+    background: rgb(72, 100, 69);
+    text-align: left;
+    padding: 16px;
+}
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 10px;
+    border-radius: 8px;
+}
+.flex-item {
+    background: rgb(52, 80, 48);
+    color: whitesmoke;
+    text-align: center;
+    padding: 8px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.flex-item:hover {
+    background: rgb(64, 104, 60);
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('imagenes/nutricion-hero.jpg') center/cover no-repeat;
+    height: 60vh;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    margin: 16px;
+    padding: 20px;
+}
+.hero-content {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.hero button {
+    background-color: rgb(72, 100, 69);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hero button:hover {
+    background-color: rgb(90, 130, 85);
+}
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+}
+article {
+    background: rgb(206, 219, 219);
+    padding: 16px;
+    border-radius: 8px;
+}
+.tarjetas-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.tarjeta {
+    flex: 1;
+    background-color: rgb(191, 212, 212);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 10px;
+}
+.sombra {
+    box-shadow: 5px 5px 10px gray;
+}
+.img-tarjeta {
+    max-width: 250px;
+    height: auto;
+    border-radius: 8px;
+}
+footer {
+    background: rgb(0, 0, 0);
+    color: rgb(235, 243, 243);
+    text-align: left;
+    padding: 20px;
+    border-radius: 8px 8px 0 0;
+}
